@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "516511309520",
+    "firebase_url": "https://enviro-a6eaf-default-rtdb.firebaseio.com",
+    "project_id": "enviro-a6eaf",
+    "storage_bucket": "enviro-a6eaf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516511309520:android:d32802db40a375934348d5",
+        "android_client_info": {
+          "package_name": "com.example.aqi2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX3lqa-q44lvW8l1QQNORgABImblTFH0w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
